@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Galería — Fundación Dimas</title>
-<meta name="description" content="Fotos y videos del trabajo de Fundación Dimas en terreno.">
+<meta name="description" content="Fotos y videos del trabajo de Fundación Dimas: charlas, reinserción y el proyecto Aguas Dimas.">
 <link rel="icon" href="img/logo-dimas_180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,40 +33,65 @@
   <div class="container">
     <div class="crumbs"><a href="index.html">Home</a>›<span>Galería</span></div>
     <h1 class="reveal">Galería</h1>
-    <p class="lead reveal d1">Momentos del trabajo de la Fundación en terreno — fotos y videos de nuestros programas.</p>
+    <p class="lead reveal d1">Momentos del trabajo de la Fundación: charlas y difusión, reinserción y el proyecto Aguas Dimas.</p>
   </div>
 </header>
 
 <section class="section-pad">
   <div class="container">
-    <div class="tabs reveal">
-      <a href="#" data-tab="all" class="active">Todo</a>
-      <a href="#" data-tab="foto">Fotos</a>
-      <a href="#" data-tab="video">Videos</a>
+    <div class="tabs reveal" role="tablist">
+      <a href="#" data-panel="fotos" class="active" role="tab">Fotos</a>
+      <a href="#" data-panel="videos" role="tab">Videos</a>
     </div>
 
-    <div class="masonry">
-      <figure class="reveal" data-cat="foto"><img src="img/Slider-interno-fundacion-dimas.jpg" alt=""><figcaption>Trabajo en terreno</figcaption></figure>
-      <figure class="reveal d1" data-cat="foto"><img src="img/reinsercion-social.jpg" alt=""><figcaption>Reinserción social</figcaption></figure>
-      <figure class="reveal d2" data-cat="foto"><img src="img/Objetivos-fundacion-dimas-1.jpg" alt=""><figcaption>Nuestros objetivos</figcaption></figure>
-      <figure class="reveal" data-cat="foto"><img src="img/prision.jpg" alt=""><figcaption>Etapa intra penitenciaria</figcaption></figure>
-      <figure class="reveal d1" data-cat="foto"><img src="img/historia-de-khristian.png" alt=""><figcaption>La historia de Khristian</figcaption></figure>
-      <figure class="reveal d2" data-cat="foto"><img src="img/Objetivos-fundacion-dimas-2.jpg" alt=""><figcaption>Programas en marcha</figcaption></figure>
-      <figure class="reveal" data-cat="foto"><img src="img/Fundacion-dimas-Kristian-briones.jpg" alt=""><figcaption>Khristian Briones, fundador</figcaption></figure>
-      <figure class="reveal d1" data-cat="foto"><img src="img/reinsercion-social_manos.png" alt=""><figcaption>Manos que ayudan</figcaption></figure>
-
-      <figure class="reveal d2" data-cat="video" style="background:var(--ink)">
-        <img src="img/videos.jpg" alt="">
-        <figcaption style="opacity:1;transform:none">▶ Video · Fundación Dimas</figcaption>
-      </figure>
-      <figure class="reveal" data-cat="video" style="background:var(--ink)">
-        <img src="img/fotos.jpg" alt="">
-        <figcaption style="opacity:1;transform:none">▶ Video · Testimonios</figcaption>
-      </figure>
+    <!-- ===== FOTOS ===== -->
+    <div class="gal-panel" id="panel-fotos">
+      <div class="gal-grid reveal">
+        <button class="gal-tile" data-img="img/gallery/Khristian-Briones.jpg"><img src="img/gallery/Khristian-Briones.jpg" alt="Khristian Briones"><span class="gal-tile__cap">Khristian Briones, fundador</span></button>
+        <button class="gal-tile" data-img="img/gallery/briones.jpg"><img src="img/gallery/briones.jpg" alt="Khristian Briones"><span class="gal-tile__cap">Khristian Briones</span></button>
+        <button class="gal-tile" data-img="img/gallery/Khristian_Briones_Foto_Khristian_Briones241017.jpg"><img src="img/gallery/Khristian_Briones_Foto_Khristian_Briones241017.jpg" alt="Khristian Briones"><span class="gal-tile__cap">Khristian Briones</span></button>
+        <button class="gal-tile" data-img="img/gallery/PADRE-NICOLaS-VIAL-Y-KHRISTIAN-BRIONES.jpg"><img src="img/gallery/PADRE-NICOLaS-VIAL-Y-KHRISTIAN-BRIONES.jpg" alt="Con el Padre Nicolás Vial"><span class="gal-tile__cap">Junto al Padre Nicolás Vial</span></button>
+        <button class="gal-tile" data-img="img/gallery/2018-03-15.jpg"><img src="img/gallery/2018-03-15.jpg" alt="Charla de inserción social"><span class="gal-tile__cap">Charla de inserción social</span></button>
+        <button class="gal-tile" data-img="img/gallery/222372_1_5adf8559c33bd.jpg"><img src="img/gallery/222372_1_5adf8559c33bd.jpg" alt="Exposición ante público"><span class="gal-tile__cap">Exposición ante público</span></button>
+        <button class="gal-tile" data-img="img/gallery/DcmcpBBXkAANcAl.jpg"><img src="img/gallery/DcmcpBBXkAANcAl.jpg" alt="Charla con la comunidad"><span class="gal-tile__cap">Charla con la comunidad</span></button>
+        <button class="gal-tile" data-img="img/gallery/Fundacion-dimas-2.jpg"><img src="img/gallery/Fundacion-dimas-2.jpg" alt="Aguas Dimas"><span class="gal-tile__cap">Aguas Dimas · reparto</span></button>
+        <button class="gal-tile" data-img="img/gallery/Fundacion-dimas-4.jpg"><img src="img/gallery/Fundacion-dimas-4.jpg" alt="Aguas Dimas"><span class="gal-tile__cap">Aguas Dimas · distribución</span></button>
+        <button class="gal-tile" data-img="img/gallery/Fundacion-dimas-5.jpg"><img src="img/gallery/Fundacion-dimas-5.jpg" alt="Aguas Dimas"><span class="gal-tile__cap">Aguas Dimas · logística</span></button>
+        <button class="gal-tile" data-img="img/gallery/Fundacion-dimas-6.jpg"><img src="img/gallery/Fundacion-dimas-6.jpg" alt="Aguas Dimas"><span class="gal-tile__cap">Aguas Dimas · entrega</span></button>
+        <button class="gal-tile" data-img="img/gallery/Fundacion-dimas-7.jpg"><img src="img/gallery/Fundacion-dimas-7.jpg" alt="Aguas Dimas"><span class="gal-tile__cap">Aguas Dimas · en terreno</span></button>
+        <button class="gal-tile" data-img="img/gallery/Fundacion-dimas-8.jpg"><img src="img/gallery/Fundacion-dimas-8.jpg" alt="Aguas Dimas"><span class="gal-tile__cap">Aguas Dimas · transporte</span></button>
+        <button class="gal-tile" data-img="img/gallery/Fundacion-dimas-9.jpg"><img src="img/gallery/Fundacion-dimas-9.jpg" alt="Aguas Dimas"><span class="gal-tile__cap">Aguas Dimas · equipo</span></button>
+        <button class="gal-tile" data-img="img/gallery/Fundacion-dimas-1.jpg"><img src="img/gallery/Fundacion-dimas-1.jpg" alt="Agua purificada"><span class="gal-tile__cap">Agua purificada</span></button>
+        <button class="gal-tile" data-img="img/gallery/Fundacion-dimas-Kristian-briones-prision.jpg"><img src="img/gallery/Fundacion-dimas-Kristian-briones-prision.jpg" alt="Reinserción"><span class="gal-tile__cap">Reinserción social</span></button>
+      </div>
     </div>
-    <p style="text-align:center;color:var(--muted);margin-top:30px;font-size:.9rem">Reemplazar por las fotos y videos reales de la Fundación al publicar.</p>
+
+    <!-- ===== VIDEOS ===== -->
+    <div class="gal-panel" id="panel-videos" hidden>
+      <div class="gal-grid reveal">
+        <button class="gal-tile gal-tile--video" data-yt="bjK7pO6wefQ"><img src="https://i.ytimg.com/vi/bjK7pO6wefQ/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">Historia de Khristian Briones</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="mU0pJ7orLD4"><img src="https://i.ytimg.com/vi/mU0pJ7orLD4/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">Historia de vida · TVN Entrevista</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="szL1_3TO30s"><img src="https://i.ytimg.com/vi/szL1_3TO30s/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">De la cárcel a la inserción</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="SGqDSps0Q8Y"><img src="https://i.ytimg.com/vi/SGqDSps0Q8Y/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">Mucho Gusto 2019</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="EbwLO6hrzEk"><img src="https://i.ytimg.com/vi/EbwLO6hrzEk/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">Entrevista sobre Fundación Dimas</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="tW_eag1yQOE"><img src="https://i.ytimg.com/vi/tW_eag1yQOE/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">Exponiendo sobre Inserción Social</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="NaTQR1H8NDs"><img src="https://i.ytimg.com/vi/NaTQR1H8NDs/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">IV Congreso Social UC</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="JjNvVSeNPB0"><img src="https://i.ytimg.com/vi/JjNvVSeNPB0/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">Camiseteados 2018</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="6VXS-h7glFE"><img src="https://i.ytimg.com/vi/6VXS-h7glFE/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">Emprender es Clave · 2020</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="-gwxwRf2wTA"><img src="https://i.ytimg.com/vi/-gwxwRf2wTA/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">La realidad va por dentro</span></button>
+        <button class="gal-tile gal-tile--video" data-yt="Elf1jMqP4V4"><img src="https://i.ytimg.com/vi/Elf1jMqP4V4/hqdefault.jpg" alt="" loading="lazy"><span class="gal-tile__play"></span><span class="gal-tile__cap">1 Año Fundación Dimas</span></button>
+      </div>
+    </div>
   </div>
 </section>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <div class="lightbox__inner" id="lbInner"></div>
+  <button class="lightbox__nav prev" id="lbPrev" aria-label="Anterior">‹</button>
+  <button class="lightbox__nav next" id="lbNext" aria-label="Siguiente">›</button>
+  <button class="lightbox__close" id="lbClose" aria-label="Cerrar">✕</button>
+</div>
 
 <footer class="footer">
   <div class="container">
