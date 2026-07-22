@@ -3,8 +3,12 @@ document.documentElement.classList.add('js');
 const nav=document.querySelector('.nav');
 addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
 const tgl=document.querySelector('.nav__toggle'),links=document.querySelector('.nav__links');
-tgl?.addEventListener('click',()=>{tgl.classList.toggle('open');links.classList.toggle('open')});
-links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{tgl.classList.remove('open');links.classList.remove('open')}));
+const setMenu=(open)=>{
+  tgl.classList.toggle('open',open);links.classList.toggle('open',open);
+  document.body.style.overflow=open?'hidden':'';
+};
+tgl?.addEventListener('click',()=>setMenu(!links.classList.contains('open')));
+links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
 
 // reveal on scroll
 const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
