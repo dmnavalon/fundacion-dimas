@@ -10,6 +10,14 @@ links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{tgl.clas
 const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
+// timeline: rellena el riel al entrar en vista
+document.querySelectorAll('.timeline').forEach(tl=>{
+  const fill=tl.querySelector('.timeline__fill');if(!fill)return;
+  const grow=()=>fill.style.height=(tl.offsetHeight-12)+'px';
+  new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){grow();o.disconnect()}}),{threshold:.15}).observe(tl);
+  addEventListener('resize',()=>{if(parseInt(fill.style.height))grow()});
+});
+
 // gallery tabs (galeria page)
 document.querySelectorAll('[data-tab]').forEach(t=>t.addEventListener('click',e=>{
   e.preventDefault();

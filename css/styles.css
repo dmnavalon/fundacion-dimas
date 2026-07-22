@@ -292,6 +292,33 @@ section{position:relative}
 .footer a:hover{color:var(--amber)}
 .footer__bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.82rem;color:rgba(255,255,255,.5)}
 
+/* ============ TIMELINE (historia de vida) ============ */
+.timeline{position:relative;max-width:780px;margin-inline:auto;list-style:none}
+.timeline::before{content:"";position:absolute;left:21px;top:6px;bottom:6px;width:3px;border-radius:3px;
+  background:var(--line)}
+.timeline__fill{position:absolute;left:21px;top:6px;width:3px;border-radius:3px;height:0;
+  background:linear-gradient(var(--teal),var(--amber),var(--coral));transition:height 1.2s var(--ease)}
+.tl-item{position:relative;padding:0 0 30px 66px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item__dot{position:absolute;left:12px;top:4px;width:22px;height:22px;border-radius:50%;
+  background:var(--cream);border:3px solid var(--teal);box-shadow:0 0 0 5px var(--cream);z-index:2;transition:.4s var(--ease)}
+.tl-item--key .tl-item__dot{background:var(--sunrise);border-color:transparent}
+.tl-item:hover .tl-item__dot{transform:scale(1.18)}
+.tl-year{display:inline-block;font-family:var(--serif);font-weight:600;font-size:1.05rem;
+  color:#fff;background:var(--ink);padding:.15em .8em;border-radius:100px;margin-bottom:10px;letter-spacing:.01em}
+.tl-item--key .tl-year{background:var(--sunrise)}
+.tl-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 24px;
+  box-shadow:var(--shadow-sm);transition:transform .35s var(--ease),box-shadow .35s}
+.tl-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.tl-card h3{font-family:var(--serif);font-size:1.15rem;color:var(--ink);margin-bottom:.35em;line-height:1.2}
+.tl-card p{color:var(--muted);font-size:.96rem;line-height:1.6}
+.tl-card p+p{margin-top:.6em}
+.tl-quote{border-left:3px solid var(--coral);padding:14px 18px;margin-top:14px;background:rgba(238,106,72,.06);border-radius:0 12px 12px 0}
+.tl-quote p{font-family:var(--serif);font-style:italic;color:var(--navy);font-size:1rem}
+.tl-note{display:inline-block;font-size:.75rem;font-weight:700;color:var(--teal-deep);background:rgba(49,180,214,.12);
+  padding:.2em .7em;border-radius:100px;margin-top:10px}
+@media(max-width:520px){.tl-item{padding-left:54px}.tl-card{padding:16px 18px}}
+
 /* reveal on scroll — solo se ocultan si hay JS (no-JS = visible) */
 .js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .js .reveal.in{opacity:1;transform:none}
