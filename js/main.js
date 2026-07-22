@@ -22,7 +22,10 @@ document.querySelectorAll('.timeline').forEach(tl=>{
 document.querySelectorAll('[data-panel]').forEach(t=>t.addEventListener('click',e=>{
   e.preventDefault();
   document.querySelectorAll('[data-panel]').forEach(x=>x.classList.toggle('active',x===t));
-  document.querySelectorAll('.gal-panel').forEach(p=>p.hidden=(p.id!=='panel-'+t.dataset.panel));
+  document.querySelectorAll('.gal-panel').forEach(p=>{
+    p.hidden=(p.id!=='panel-'+t.dataset.panel);
+    if(!p.hidden)p.querySelectorAll('.reveal').forEach(r=>r.classList.add('in'));
+  });
 }));
 
 // lightbox (fotos + videos de YouTube)
