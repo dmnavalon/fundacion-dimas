@@ -98,6 +98,8 @@ section{position:relative}
 .nav .btn{padding:.7em 1.2em;font-size:.85rem;margin-left:8px}
 .nav__toggle{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:8px}
 .nav__toggle span{width:26px;height:2.5px;background:#fff;border-radius:2px;transition:.3s}
+/* menú abierto: panel claro detrás → la X debe ser oscura siempre (haya scroll o no) */
+.nav__toggle.open span{background:var(--ink)}
 /* --- al hacer scroll: fondo crema → texto oscuro --- */
 .nav.scrolled .nav__brand{color:var(--ink);text-shadow:none}
 .nav.scrolled .nav__brand small{color:var(--teal-deep)}
